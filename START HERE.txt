@@ -1,0 +1,73 @@
+CANNAVERDE  /  OWNER’S GUIDE
+
+Open index.html to browse the catalog. The site starts in Italian every time.
+Use the flag at the top right to switch to English during your visit.
+
+Keep all the files in the same folder. If you received a ZIP, right-click it
+and choose Extract All before opening the site or editor. No installation
+or internet connection is needed.
+
+EDIT PHOTOS AND DETAILS
+
+1. Open editor.html in Edge or Chrome.
+2. In Site settings, change the name, contact email, main color, about text
+   and homepage banner. Choose banner photo replaces the whole first banner
+   background. A wide image with space on the left works best.
+3. Choose a product. Edit its brand, name, euro price, details and translations.
+   If an English field is empty, the Italian text appears in both languages.
+4. In Photos, choose a thumbnail and click Replace. Use + to add more photos.
+   Enter the photo descriptions. The first photo is the cover. Use the arrows
+   beside the cover label to change the photo order. Open Preview to check it.
+5. Click Save changes, then Choose website folder. Select the folder containing
+   this guide and index.html. The editor updates catalog.js. Refresh index.html
+   to see your saved changes.
+
+If your browser cannot save directly, click Download catalog.js. Put that file
+in this folder in place of the previous catalog.js. Check the name carefully.
+If the browser named it "catalog (1).js", it must be renamed to "catalog.js".
+Reload both pages after a manual replacement.
+
+Make a backup of this folder before large changes. Keep the images and assets
+folders. New photos from the editor are stored inside catalog.js. The originals
+in Downloads remain untouched.
+
+PRODUCT ORDER
+
+Use Add to create a product. Select Show on site when you are ready. Uncheck it
+to hide a listing while keeping the draft in the editor. The position arrows
+change product order. The first seven visible products appear under Novità.
+The first three have individual banner slides. The original three cover photos
+have special crops in the main banner. A replacement appears uncropped on its
+own product page. Use the banner photo setting for a new main composition.
+
+PHOTO REVIEW
+
+The 29 supplied files contained 28 unique images. There are 14 visible listings
+and 2 hidden drafts. MK Gummies and PolkaDot have mushroom imagery or labeling.
+Confirm the contents before including either in a cannabis catalog.
+20.jpeg and 60 (6).jpeg are identical GOO’D photos. Its price stays blank until
+you enter the correct amount. The other prices come from the euro amounts
+in your filenames. Check the labels, variants, pack sizes and prices before use.
+Photos show packaging and cannot independently establish product contents.
+
+LOCAL PREVIEW
+
+This folder is your working copy. Hidden items are omitted from the storefront
+but their data and photos remain in this folder. Keep the owner ZIP private.
+The profile, wishlist, comparison and cart are local to the visitor’s browser.
+There are no customer logins, order submissions, payment processing or age
+verification services. The adult notice is text only. No business address,
+contact email, shipping terms, customer ratings or certifications were assumed.
+No site was published. The online reference was https://www.vaporoso.it/.
+
+DESIGN ASSETS
+
+The product photos are unchanged copies of your own files. The site uses
+CSS to frame products in the banner. assets/leaf.svg is a custom vector logo.
+DM Sans is bundled locally with its license in assets/OFL.txt.
+The botanical background assets/foliage.png was created with the built-in
+OpenAI image generation tool. Its prompt follows.
+
+Use case: photorealistic-natural
+Asset type: wide horizontal editorial website masthead background photograph, 3:1 panorama.
+A cinematic close-up photograph of lush fresh green cannabis leaves under slanting sunlight in a very dark botanical setting. The right half is dominated by one very large, vivid emerald green, fully recognizable cannabis fan leaf with long pointed serrated leaflets, very sharp fine veins, and a few glistening beads of dew. The leaf is angled diagonally with the leaflets extending from lower right toward upper middle. Layer other natural leaves in deep shade around it, edges spilling out of frame. Bright filtered yellow-green rim light from upper right, beautifully airy and dimensional. The left 48 percent is empty deep almost-black forest green, a soft natural shadow of very out-of-focus foliage, smooth negative space for a later text overlay. Natural rich colors, subtle film grain, art directed professional macro photography, beautiful balance of light and shadow, photo-real. No text, no type, no graphics, no framing, no products, no people, no watermark, no smoke.

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Catalog editor</title>
+  <link rel="stylesheet" href="editor.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="identity">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="currentColor"/>
+          <path d="M11 23C6 11 17 12 26 8c0 13-4 20-13 16m-4 3 11-11" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Catalog editor
+      </div>
+      <span id="status" role="status"></span>
+      <div class="actions">
+        <button data-action="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12q10-16 20 0-10 16-20 0"/><circle cx="12" cy="12" r="3"/></svg>Preview</button>
+        <button data-action="save" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h12l5 5v13H3V3zm3 0v6h9V3M7 21v-8h10v8"/></svg>Save changes</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside aria-label="Catalog navigation">
+      <button data-action="settings" class="settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>
+        Site settings
+      </button>
+      <button data-action="browse" aria-controls="browser" aria-expanded="false" class="mobile">Products <span aria-hidden="true">⌄</span></button>
+      <div id="browser">
+        <div class="row">
+          <h2>Products <span id="count"></span></h2>
+          <button data-action="add" class="small"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>Add</button>
+        </div>
+        <input id="search" type="search" placeholder="Find a product or brand" aria-label="Find a product or brand">
+        <nav id="products" aria-label="Products"></nav>
+      </div>
+    </aside>
+    <main id="workspace">
+      <p id="message" role="alert" hidden></p>
+      <div id="view"></div>
+      <noscript>Enable JavaScript to edit your catalog.</noscript>
+    </main>
+  </div>
+
+  <input type="file" id="upload" accept="image/jpeg,image/png,image/webp" hidden>
+  <dialog id="save-dialog" aria-labelledby="save-title">
+    <h2 id="save-title">Save your catalog</h2>
+    <p id="save-instructions">Choose the website folder containing <strong>editor.html</strong> and <strong>index.html</strong>. Saving replaces only <strong>catalog.js</strong>. Your original photos stay unchanged.</p>
+    <p id="save-error" role="alert" hidden></p>
+    <button class="primary" data-action="write">Choose website folder</button>
+    <p>To save manually, download the file and replace <strong>catalog.js</strong> in the website folder. Keep the exact filename, then refresh the storefront.</p>
+    <div class="row">
+      <button data-action="download">Download catalog.js</button>
+      <button data-action="cancel">Cancel</button>
+    </div>
+  </dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <form method="dialog" class="row">
+      <button value="cancel" autofocus>Cancel</button>
+      <button value="remove" class="danger">Remove</button>
+    </form>
+  </dialog>
+</body>
+</html>
